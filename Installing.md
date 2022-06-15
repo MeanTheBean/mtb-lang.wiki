@@ -3,7 +3,7 @@ Windows:
 1. Download [git](https://git-scm.com/downloads)
 2. Download [python](https://www.python.org/downloads/)
 3. Open a directory in command prompt
-4. Type ```https://github.com/MeanTheBean/mtb-lang.git``` in to command prompt
+4. Type ```git clone https://github.com/MeanTheBean/mtb-lang.git``` in to command prompt
 5. Type ```cd mtb-lang``` and then ```py main.py [path to program]```
 
 Unix:
