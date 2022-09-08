@@ -8,8 +8,8 @@ Windows:
 
 Unix:
 
-1. Download [git](https://git-scm.com/downloads)
-2. Download [python](https://www.python.org/downloads/)
+1. Download [git](https://git-scm.com/downloads) with sudo apt install git
+2. Download [python](https://www.python.org/downloads/) with sudo apt install python
 3. Open a directory in terminal
 4. Type ```git clone https://github.com/MeanTheBean/mtb-lang.git``` in to terminal
 5. Type ```cd mtb-lang``` and then ```python3 main.py [path to program]```
