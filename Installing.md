@@ -8,8 +8,14 @@ Windows:
 
 Debian Linux:
 
-1. Download [git](https://git-scm.com/downloads) with ```sudo apt install git```
-2. Download [python3](https://www.python.org/downloads/) with ```sudo apt install python3```
-3. Open a directory in terminal
-4. Type ```git clone https://github.com/MeanTheBean/mtb-lang.git``` in to terminal
-5. Type ```cd mtb-lang``` and then ```python3 ./main.py [path to program]```
+1. Download nessasary packages with ```sudo apt install git python 3```
+2. Open a directory in terminal
+3. Type ```git clone https://github.com/MeanTheBean/mtb-lang.git``` in to terminal
+4. Type ```cd mtb-lang``` and then ```python3 ./main.py [path to program]```
+
+Arch Linux:
+
+1. Download nessasary packages with ```sudo pacman -S git python 3```
+2. Open a directory in terminal
+3. Type ```git clone https://github.com/MeanTheBean/mtb-lang.git``` in to terminal
+4. Type ```cd mtb-lang``` and then ```python3 ./main.py [path to program]```
