@@ -1,3 +1,10 @@
+#Values
+A value is a data type that can be passed into a function or stored in a variable
+
+##Basic Values
+Coming soon
+
+
 _sysput:
 
 A Simple function to print stuff to the console
