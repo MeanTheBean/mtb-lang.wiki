@@ -9,7 +9,8 @@ _sysput:
 
 A Simple function to print stuff to the console
 
-```_sysput Hello, World```
+```_sysput <data>```
+Example: ```_sysput v.Hello, World```
 
 Output: ```Hello, World```
 
@@ -17,10 +18,12 @@ _mkvar:
 
 Adds a variable in the global context
 
-```_mkvar testvar```
+```_mkvar <variable name>```
+Example: ```_mkvar my_var```
 
-_setvar:
+_vardata
 
-Sets the current active variable
+Sets the data of a variables
 
-```_setvar testvar```
+```_vardata <variable name> <data>```
+Example: ```_vardata my_var v.Hello```
